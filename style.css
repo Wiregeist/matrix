@@ -1,0 +1,102 @@
+* {
+  margin: 0; padding: 0; box-sizing: border-box;
+}
+body {
+  font-family: 'Share Tech Mono', monospace;
+  color: #00ff99;
+  background: black;
+  overflow-x: hidden;
+}
+canvas#matrix {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: -1;
+  background: black;
+}
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: rgba(0,0,0,0.7);
+  position: sticky;
+  top: 0;
+}
+.site-header .logo {
+  font-size: 1.5rem;
+  color: #0f0;
+}
+.site-header nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #0f0;
+  transition: 0.3s;
+}
+.site-header nav a:hover { color: #fff; }
+
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+}
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+.hero span {
+  color: #0f0;
+  text-shadow: 0 0 10px #0f0;
+}
+.hero .cta {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 25px;
+  border: 1px solid #0f0;
+  color: #0f0;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.hero .cta:hover {
+  background: #0f0;
+  color: black;
+}
+
+section {
+  padding: 80px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #0f0;
+}
+ul {
+  list-style: none;
+}
+ul li {
+  margin: 10px 0;
+}
+
+#join .buttons {
+  margin-top: 20px;
+}
+#join .buttons a {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 20px;
+  border: 1px solid #0f0;
+  text-decoration: none;
+  color: #0f0;
+  transition: 0.3s;
+}
+#join .buttons a:hover {
+  background: #0f0;
+  color: black;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.8);
+}
